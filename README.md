@@ -183,3 +183,7 @@ OpenGL is unavailable.
 
 The sensor sends 640×480 depth aligned to 1280×960 colour. Each frame is uploaded to the
 GPU, drawn into a 1280×720 image, then shown in the window and copied to the webcam.
+
+## Licence
+
+[MIT](LICENSE)

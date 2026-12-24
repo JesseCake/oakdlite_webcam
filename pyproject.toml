@@ -3,6 +3,8 @@ name = "oakdlite-webcam"
 version = "0.1.0"
 description = "View an OAK-D Lite as a point cloud and use the view as a webcam"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "jesse", email = "noodlepringle@gmail.com" }
 ]
