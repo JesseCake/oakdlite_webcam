@@ -1,0 +1,31 @@
+[project]
+name = "oakdlite-webcam"
+version = "0.1.0"
+description = "View an OAK-D Lite as a point cloud and use the view as a webcam"
+readme = "README.md"
+authors = [
+    { name = "jesse", email = "noodlepringle@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "depthai>=3.1",
+    "glfw>=2.11.1",
+    "imgui-bundle>=1.93.0",
+    "moderngl>=5.13.0",
+    "numpy>=2.2.6",
+    "opencv-python-headless>=5.1.0.95",
+    "pyopengl>=4.0.0",
+    "pyvirtualcam>=0.15.0",
+]
+
+[project.scripts]
+oakdlite-webcam = "oakdlite_webcam:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
